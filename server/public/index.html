@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onalytics — Open Source Analytics</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <ellipse cx="12" cy="12" rx="10" ry="4"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
+          <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+        </svg>
+        <span>Onalytics</span>
+      </div>
+      <div class="header-right">
+        <select id="siteSelect"></select>
+        <div class="range-buttons">
+          <button class="range-btn" data-range="24h">24h</button>
+          <button class="range-btn active" data-range="7d">7d</button>
+          <button class="range-btn" data-range="30d">30d</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard" id="dashboard">
+    <!-- Stats cards -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-label">Page Views</div>
+        <div class="stat-value" id="totalViews">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Unique Visitors</div>
+        <div class="stat-value" id="uniqueVisitors">—</div>
+      </div>
+    </div>
+
+    <!-- Chart -->
+    <div class="card">
+      <h3>Views Over Time</h3>
+      <canvas id="viewsChart" height="120"></canvas>
+    </div>
+
+    <div class="grid-2">
+      <!-- Top pages -->
+      <div class="card">
+        <h3>Top Pages</h3>
+        <table id="topPagesTable"><tbody></tbody></table>
+      </div>
+      <!-- Top referrers -->
+      <div class="card">
+        <h3>Top Referrers</h3>
+        <table id="topReferrersTable"><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <!-- Devices -->
+      <div class="card">
+        <h3>Devices</h3>
+        <table id="deviceTable"><tbody></tbody></table>
+      </div>
+      <!-- Browsers -->
+      <div class="card">
+        <h3>Browsers</h3>
+        <table id="browserTable"><tbody></tbody></table>
+      </div>
+      <!-- OS -->
+      <div class="card">
+        <h3>Operating Systems</h3>
+        <table id="osTable"><tbody></tbody></table>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

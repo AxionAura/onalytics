@@ -1,0 +1,19 @@
+{
+  "name": "@axionaura/onalytics",
+  "version": "1.0.0",
+  "description": "Open source, privacy-first web analytics. No cookies, no tracking, no BS.",
+  "license": "MIT",
+  "author": "AxionAura",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AxionAura/onalytics"
+  },
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5"
+  }
+}
